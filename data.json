@@ -1,0 +1,50 @@
+[
+    {
+        "execution_date": "01/03/2026",
+        "api": "sei-backend",
+        "endpoint": "/v1/cadastral",
+        "method": "POST",
+        "TPS": 150,
+        "P95": 150
+    },
+    {
+        "execution_date": "02/03/2026",
+        "api": "sei-backend",
+        "endpoint": "/v1/cadastral",
+        "method": "POST",
+        "TPS": 159,
+        "P95": 80
+    },
+    {
+        "execution_date": "03/03/2026",
+        "api": "sei-backend",
+        "endpoint": "/v1/cadastral",
+        "method": "POST",
+        "TPS": 180,
+        "P95": 50
+    },
+        {
+        "execution_date": "04/03/2026",
+        "api": "sei-backend",
+        "endpoint": "/v1/cadastral",
+        "method": "POST",
+        "TPS": 200,
+        "P95": 40
+    },
+    {
+        "execution_date": "01/03/2026",
+        "api": "monetario-backend",
+        "endpoint": "/v1/cadastral",
+        "method": "POST",
+        "TPS": 12,
+        "P95": 100
+    },
+    {
+        "execution_date": "02/03/2026",
+        "api": "monetario-backend",
+        "endpoint": "/v1/cadastral",
+        "method": "POST",
+        "TPS": 50,
+        "P95": 80
+    }
+]
